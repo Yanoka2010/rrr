@@ -1,0 +1,39 @@
+.postContainer {
+    padding: 10px;
+}
+
+.postContainer-content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+}
+.main-title {
+    text-align: center;
+    font-size: 48px;
+}
+.post-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: var(--spacing-md);
+    list-style: none;
+    text-align: center;
+    font-size: 20px;
+    font-weight: 300;
+}
+
+.pagination{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    width: 600px;
+    margin: 0 auto;
+}
+
+.pagination>div{
+    cursor: pointer;
+}
+
+.pagination>div.active{
+    color: rgb(255, 0, 255);
+}

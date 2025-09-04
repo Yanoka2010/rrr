@@ -1,0 +1,18 @@
+.post-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.postCard {
+    display: flex;
+    width: 320px;
+    min-height: 240px;
+    padding: 10px 20px;
+    border-radius: 20px;
+    background-color: #412a2a;
+}
+
+.postCard-title {
+    margin-bottom: 8px;
+}
